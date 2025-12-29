@@ -1,0 +1,9 @@
+graph TD
+    Internet((Internet)) --- Firewall[Firewall PFsense]
+    Firewall --- CoreSwitch[Switch Core L3]
+    CoreSwitch --- Server1[Servidor Windows AD/File]
+    CoreSwitch --- Server2[Servidor Linux ERP/DB]
+    CoreSwitch --- Backup[Storage Backup]
+    CoreSwitch --- AccessSwitch[Switch Acesso L2]
+    AccessSwitch --- Workstations[Estações de Trabalho]
+    AccessSwitch --- WiFi[Access Points WiFi]

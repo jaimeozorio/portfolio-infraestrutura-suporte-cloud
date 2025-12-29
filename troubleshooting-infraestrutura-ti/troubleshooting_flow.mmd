@@ -1,0 +1,8 @@
+graph TD
+    Start((Início)) --> Identification[Identificação do Problema]
+    Identification --> Analysis[Análise e Coleta de Dados]
+    Analysis --> Hypothesis[Formulação de Hipótese]
+    Hypothesis --> Testing[Teste da Solução]
+    Testing -- Falha --> Hypothesis
+    Testing -- Sucesso --> Validation[Validação e Documentação]
+    Validation --> End((Fim))

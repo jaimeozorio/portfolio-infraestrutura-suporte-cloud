@@ -1,0 +1,10 @@
+graph TD
+    HQ[Matriz] --- VPN{VPN Site-to-Site}
+    VPN --- Branch[Filial]
+    HQ --- Remote[Usuários Remotos / VPN Client]
+    
+    subgraph HQ_Internal[Rede Interna Matriz]
+        VLAN10[VLAN 10 - Dados]
+        VLAN20[VLAN 20 - Voz/VoIP]
+        VLAN30[VLAN 30 - WiFi Visitantes]
+    end

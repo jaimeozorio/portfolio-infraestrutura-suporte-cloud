@@ -1,0 +1,11 @@
+graph TD
+    User((Usuário)) --> IGW[Internet Gateway]
+    IGW --> VPC[VPC / VNet]
+    subgraph VPC_Net[Rede Cloud]
+        PublicSubnet[Subnet Pública]
+        PrivateSubnet[Subnet Privada]
+        PublicSubnet --> WebServer[Instância EC2 / VM]
+        PrivateSubnet --> DBServer[RDS / SQL Database]
+        SG[Security Groups / NSG] -.-> WebServer
+        SG -.-> DBServer
+    end

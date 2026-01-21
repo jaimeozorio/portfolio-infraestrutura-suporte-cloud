@@ -1,4 +1,4 @@
-# Portfólio Técnico: Infraestrutura, Suporte e Cloud
+# Portfólio Técnico: Infraestrutura
 
 Bem-vindo ao meu portfólio profissional. Aqui documento projetos, laboratórios e experiências adquiridas ao longo de mais de 10 anos de atuação na área de Tecnologia da Informação.
 
@@ -9,7 +9,6 @@ Analista de TI sênior com sólida experiência em ambientes corporativos críti
 - **Sistemas Operacionais:** Windows Server (AD, GPO, WSUS), Linux (Debian, Ubuntu, CentOS).
 - **Redes e Segurança:** Firewall PFsense, VPN (IPsec/OpenVPN), VLANs, Roteamento, Monitoramento (Zabbix).
 - **Serviços e ERP:** Suporte a ERP TOTVS, SQL Server, Servidores Web (Nginx/Apache).
-- **Cloud (Em formação):** Fundamentos AWS e Azure, IaaS, Redes Virtuais, IAM.
 - **Soft Skills:** Troubleshooting avançado, documentação técnica, foco em processos e atendimento ao usuário.
 
 ## Projetos e Documentações
@@ -19,10 +18,10 @@ Este repositório está organizado em subprojetos que detalham diferentes áreas
 2.  [**Troubleshooting de Infraestrutura**](./troubleshooting-infraestrutura-ti/): Casos reais de resolução de problemas críticos (Rede, Servidores, ERP).
 3.  [**Administração de Servidores**](./administracao-servidores-linux-windows/): Gestão de ambientes híbridos Windows e Linux.
 4.  [**Redes Corporativas LAN/WAN**](./redes-corporativas-lan-wan/): Conectividade segura entre unidades e acesso remoto.
-5.  [**Fundamentos de Cloud**](./cloud-fundamentos-aws-azure/): Laboratórios e conceitos de AWS e Azure.
+
 
 ## Objetivo Profissional
-Busco oportunidades como **Analista de Infraestrutura Sênior**, **Analista de Suporte Especialista** ou **Analista de Cloud Júnior**, onde possa aplicar minha experiência em ambientes críticos e contribuir para a modernização tecnológica da empresa.
+Busco oportunidades como **Analista de Infraestrutura **, **Analista de Suporte N1 ou N2**, onde possa aplicar minha experiência em ambientes críticos e contribuir para a modernização tecnológica da empresa.
 
 ---
 

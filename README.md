@@ -3,7 +3,7 @@
 Bem-vindo ao meu portfólio profissional. Aqui documento projetos, laboratórios e experiências adquiridas ao longo de mais de 10 anos de atuação na área de Tecnologia da Informação.
 
 ## Perfil Profissional
-Analista de TI sênior com sólida experiência em ambientes corporativos críticos. Especialista em suporte técnico de nível 2 e 3, administração de servidores (Linux/Windows), redes LAN/WAN e segurança de borda. Atualmente em transição para Cloud Computing, focando em arquiteturas AWS e Azure.
+Analista de TI sênior com sólida experiência em ambientes corporativos críticos. Especialista em suporte técnico de nível 2 e 3, administração de servidores (Linux/Windows), redes LAN/WAN e segurança de borda..
 
 ## Competências Técnicas
 - **Sistemas Operacionais:** Windows Server (AD, GPO, WSUS), Linux (Debian, Ubuntu, CentOS).
